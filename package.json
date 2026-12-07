@@ -1,0 +1,13 @@
+{
+  "name": "wa-folders-mcp-bridge",
+  "version": "1.3.1",
+  "description": "Local MCP server that lets Claude Desktop, Cursor and other MCP apps read the WhatsApp Web folders you allow in the WA Folders Chrome extension. No network, never sends WhatsApp messages.",
+  "main": "wa-folders-agent.js",
+  "bin": { "wa-folders-mcp-bridge": "wa-folders-agent.js" },
+  "scripts": { "test": "node test/smoke.test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "whatsapp", "whatsapp-web", "chrome-extension", "native-messaging", "claude", "cursor", "local-first"],
+  "repository": { "type": "git", "url": "git+https://github.com/chumzygood/wa-folders-mcp-bridge.git" },
+  "homepage": "https://wafolders.com/",
+  "license": "MIT"
+}
