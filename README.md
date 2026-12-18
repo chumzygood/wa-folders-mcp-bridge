@@ -1,5 +1,7 @@
 # WA Folders MCP Bridge
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chumzygood-wa-folders-mcp-bridge-b98df4a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chumzygood-wa-folders-mcp-bridge-b98df4a1)
+
 A small, local [Model Context Protocol](https://modelcontextprotocol.io) server that lets Claude Desktop, Cursor, Codex or any MCP app read the WhatsApp Web chat folders you choose in the **[WA Folders](https://wafolders.com/)** Chrome extension.
 
 - **Local only.** No server, no network calls, no account. It talks to the extension over a private local socket.
